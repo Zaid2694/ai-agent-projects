@@ -1,0 +1,9 @@
+langchain
+langchain-google-genai
+langchain-core
+python-dotenv
+ddgs
+requests
+jsonschema
+google-genai
+pydantic

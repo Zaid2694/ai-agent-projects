@@ -1,0 +1,11 @@
+{
+    "types":"object",
+    "properties":{
+        "batch":{
+            "type":"string",
+            "description":"The batch day to check"
+        }
+    },
+    "required":["batch"]
+}
+

@@ -1,0 +1,37 @@
+find me top 3 books of python programmming
+
+
+1- student request
+2- book-search
+3- fetch Api
+4- gemini
+5- gemini result
+
+gemini + python
+
+Whau is python?
+LLM Applications
+
+find 3 python books & tell theoir authors
+
+find 3 python books sutiable for benggners ,compare their publisacation
+years & recommed the mosst recent one
+
+2 books 1 missing
+3 book extra search
+
+result ->use->decided
+
+geniai model 
+search_books() tool
+open liabery
+
+Approach A
+1.search py books - if book.count==3 ->ye simple task ka leya
+2. 3 result
+3. publication years
+4. ask prepare
+
+Approach B
+find 3 python books and reccomed the most common.
+2 book,

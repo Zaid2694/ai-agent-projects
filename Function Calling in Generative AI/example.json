@@ -1,0 +1,12 @@
+{
+    "type":"object",
+    "properties":{
+        "name":{"type":"string"},
+         "degree":{"type":"string"},
+          "course":{"type":"string",
+          "enum":["Python" , "Datasentist"]
+        }
+
+    },
+    "required":["name","degree","course"]
+}
